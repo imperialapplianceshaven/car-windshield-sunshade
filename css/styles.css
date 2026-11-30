@@ -165,7 +165,7 @@ a { color: inherit; }
 .thumb.is-active { border-color: var(--navy); }
 
 .product__brand { color: var(--red); font: italic 400 clamp(2.2rem, 10vw, 3rem)/1.1 var(--font-display); }
-.product__title { margin-top: 0; font: italic 400 clamp(2.4rem, 11vw, 3.4rem)/1.1 var(--font-display); letter-spacing: -.01em; }
+.product__title { margin-top: 0; font: 700 clamp(1.5rem, 6.6vw, 2rem)/1.2 var(--font-body); letter-spacing: -.01em; }
 .rating { display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; text-decoration: none; }
 .rating__count { text-decoration: underline; text-underline-offset: 4px; }
 
